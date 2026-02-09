@@ -1,0 +1,8 @@
+{
+  "name": "Ethos Social",
+  "description": "A mindful social media platform focused on healthy engagement, mental well-being, and algorithm transparency.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
